@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Employee Management Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>HR Employee Management Tool</h1>
+
+    <div class="dashboard">
+        <div class="card">
+            <h2 id="totalEmployees">0</h2>
+            <p>Total Employees</p>
+        </div>
+
+        <div class="card">
+            <h2 id="activeEmployees">0</h2>
+            <p>Active Employees</p>
+        </div>
+
+        <div class="card">
+            <h2 id="leaveEmployees">0</h2>
+            <p>On Leave</p>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <input type="text" id="name" placeholder="Employee Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="department" placeholder="Department">
+        <input type="text" id="position" placeholder="Position">
+
+        <select id="status">
+            <option>Active</option>
+            <option>On Leave</option>
+        </select>
+
+        <button onclick="addEmployee()">Add Employee</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Search Employee..." onkeyup="searchEmployee()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>Position</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="employeeTable"></tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
